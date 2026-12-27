@@ -1,4 +1,3 @@
-# Only the encrypted index.html goes on GitHub. Git skips everything else.
 /*
 !/.gitignore
 !/index.html
